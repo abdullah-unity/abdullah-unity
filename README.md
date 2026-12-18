@@ -26,12 +26,6 @@ A colorful arcade game inspired by the satisfying hole-collecting game genre.
 ### 🔎 Find the Needle
 A hidden-object game I developed and released on Steam, with a mobile version as well.
 
-> Gameplay videos and screenshots are coming soon as I bring these projects back into my portfolio.
-
-## 🧰 Unity Tools
-
-I’m preparing useful Unity tools to share publicly. Try them out, tell me what worked for you, and suggest what I can improve.
-
 ## 🛠️ My Toolkit
 
 **Unity** · **C#** · **Git**
