@@ -1,38 +1,41 @@
-<h1 align="center">Muhammed Abdullah</h1>
+<p align="center">
+  <img src="profile-banner.png" alt="Colorful indie game worlds representing my Unity projects" width="100%" />
+</p>
 
-<h3 align="center">Unity Game Developer · Games · Tools</h3>
+<h1 align="center">Mohammed Abdullah</h1>
+
+<p align="center"><strong>Unity Game Developer · Games · Tools</strong></p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=700&height=50&lines=Unity+Game+Developer;Creating+games+and+useful+Unity+tools;From+game+ideas+to+playable+experiences"
-       alt="Unity Game Developer — creating games and useful Unity tools" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=650&height=45&lines=Building+playable+worlds+with+Unity;Making+games+for+PC+and+mobile;Creating+useful+tools+for+game+developers" alt="Animated text about building games and tools with Unity" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Unity-Game%20Development-111827?style=for-the-badge&logo=unity&logoColor=white" alt="Unity game development" />
+  <img src="https://img.shields.io/badge/C%23-Gameplay%20Development-512BD4?style=for-the-badge&logo=csharp&logoColor=white" alt="C sharp gameplay development" />
+  <img src="https://img.shields.io/badge/PC%20%26%20Mobile-Game%20Projects-0EA5E9?style=for-the-badge" alt="PC and mobile game projects" />
 </p>
 
 ---
 
-## About me
+## 🎮 Featured Games
 
-I’m a Unity game developer who enjoys turning ideas into playable experiences. I’ve worked on games for both PC and mobile, and I’m now preparing to share more of my projects and tools here.
-
-## Selected games
-
-### 🎮 All in Hole
-A hole-themed arcade game inspired by the fun of games like Hole.io.
+### 🕳️ All in Hole
+A colorful arcade game inspired by the satisfying hole-collecting game genre.
 
 ### 🔎 Find the Needle
-A hidden-object game I developed, released on Steam, and also made for phones.
+A hidden-object game I developed and released on Steam, with a mobile version as well.
 
-*I’m refreshing these projects and will add gameplay videos and screenshots here soon.*
+> Gameplay videos and screenshots are coming soon as I bring these projects back into my portfolio.
 
-## Unity tools
+## 🧰 Unity Tools
 
-I’ve also created tools to help with game development and plan to share them publicly. If you try one, please leave feedback or open an issue to let me know how useful it was.
+I’m preparing useful Unity tools to share publicly. Try them out, tell me what worked for you, and suggest what I can improve.
 
-## Tools I use
+## 🛠️ My Toolkit
 
-Unity · C# · Git
+**Unity** · **C#** · **Git**
 
 ---
 
-<p align="center">
-  Thanks for stopping by — more games and tools coming soon.
-</p>
+<p align="center"><em>Thanks for visiting — more games and tools are on the way.</em></p>
