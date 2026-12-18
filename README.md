@@ -1,4 +1,4 @@
-<h1 align="center">Mohammed Abdullah</h1>
+<h1 align="center">Muhammed Abdullah</h1>
 
 <h3 align="center">Unity Game Developer · Games · Tools</h3>
 
