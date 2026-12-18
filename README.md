@@ -51,7 +51,7 @@ Developed a mobile arcade game featuring satisfying hole-collection mechanics, i
 
 **Platform:** Mobile (Android & iOS)
 
-Developed a mobile hidden-object puzzle game focused on observation, object discovery, and intuitive gameplay mechanics.
+Developed a mobile simulation game inspired by the popular needle-in-a-haystack concept, challenging players to search through piles of hay to discover a hidden needle.
 
 ---
 
