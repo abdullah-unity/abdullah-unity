@@ -2,7 +2,7 @@
   <img src="profile-banner.png" alt="Colorful indie game worlds representing my Unity projects" width="100%" />
 </p>
 
-<h1 align="center">Mohammed Abdullah</h1>
+<h1 align="center">Muhammed Abdullah</h1>
 
 <p align="center"><strong>Unity Game Developer · Games · Tools</strong></p>
 
